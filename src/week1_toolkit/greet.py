@@ -1,5 +1,4 @@
-
-def greet(name: str, excited:bool = False) -> str:
+def greet(name: str, excited: bool = False) -> str:
     """
     Returns a greeting message for the given name.
 
@@ -13,11 +12,12 @@ def greet(name: str, excited:bool = False) -> str:
     message = f"Hello, {name}! Welcome to AI Engineering."
     return message.upper() if excited else message
 
+
 if __name__ == "__main__":
     print(greet("Albin", excited=True))
 
 
-def farewell(name:str) -> str:
+def farewell(name: str) -> str:
     """
     Returns a farewell message for the given name.
 
